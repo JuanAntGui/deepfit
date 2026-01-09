@@ -4,7 +4,7 @@ Max AI Coach is a web application that lets users chat with an AI strength coach
 
 ## Features
 - **Conversational coaching** – Chat with Max to request routines, revisions, or general fitness guidance. Responses reference stored profile data when available.
-- **Structured workouts** – Workouts are emitted as JSON payloads inside action tokens (`CREATE_WORKOUT`, `UPDATE_WORKOUT`, `DELETE_WORKOUT`). The client parses these tokens and stores each draft.
+- **Structured workouts** – Workouts are emitted as JSON payloads inside action tokens (`CREATE_WORKOUT`, `UPDATE_WORKOUT`, `DELETE_WORKOUT`). The client parses these tokens and stores each draft. (;)
 - **Workout Workspace** – A slide-in panel shows every draft for the current or any previous conversation. Users can rename workouts, mark favourites, save them to their library, or delete drafts without leaving the chat.
 - **Persistence** – Conversation history and workouts are synchronised to `localStorage`, so drafts survive page reloads and can be reopened later.
 - **Profile-aware context** – When a user profile exists, it is injected into the system prompt so the assistant can tailor recommendations.
