@@ -22,7 +22,7 @@ const PageTitle = () => {
     const path = location.pathname;
     
     const baseMeta = {
-      title: "Max AI Coach - Personal AI Fitness Trainer | Jordan Montée (AlikelDev)",
+      title: "Max AI Coach - Personal AI Fitness Trainer",
       description: "Transform your fitness journey with Max AI Coach. Get personalized workouts, form analysis, and expert guidance tailored to your fitness level.",
       keywords: "AI fitness coach, personal trainer, workout tracker, strength training"
     };
@@ -31,7 +31,7 @@ const PageTitle = () => {
       case '/':
         return {
           ...baseMeta,
-          title: "Max AI Coach - AI-Powered Fitness Training | Alikearn Studio",
+          title: "Max AI Coach - AI-Powered Fitness Training",
           description: "Your personal AI fitness trainer for customized workouts, form analysis, and progress tracking. Transform your fitness journey today.",
           keywords: "AI fitness coach, personal trainer, workout planner, fitness app"
         };
@@ -210,23 +210,17 @@ const App = () => {
             <footer className="py-6 bg-[#D1E8FF] mt-auto">
               <div className="container mx-auto px-4">
                 <div className="max-w-4xl mx-auto">
-                  <div className="flex flex-col md:flex-row justify-between items-center mb-4">
+                  <div className="flex flex-col md:flex-row justify-center items-center mb-4">
                     <p className="text-sm text-gray-700 mb-4 md:mb-0">
-                      <strong>Max AI Coach</strong> - Your personal AI fitness trainer developed by 
-                      <a href="https://github.com/AliKelDev" className="text-[#4A90E2] hover:underline ml-1">Jordan Montée (AlikelDev)</a>
+                      <strong>Max AI Coach</strong> - Your personal AI fitness trainer
                     </p>
-                    <div className="flex space-x-4">
-                      <a href="https://deep-chef.netlify.app/" className="text-sm text-[#4A90E2] hover:underline">DeepChef</a>
-                      <a href="https://pixelle3-alikearn.com/" className="text-sm text-[#4A90E2] hover:underline">Pixelle3</a>
-                      <a href="https://linkforge-alikeldev.netlify.app/" className="text-sm text-[#4A90E2] hover:underline">LinkForge</a>
-                    </div>
                   </div>
                   <p className="text-sm text-gray-600 text-center md:text-left">
                     Max AI Coach offers personalized workout plans, strength training guidance, progress tracking and analytics, 
                     form analysis, and body composition monitoring for fitness enthusiasts of all levels.
                   </p>
                   <p className="text-xs text-gray-500 mt-4 text-center">
-                    © 2023-2025 Alikearn Studio. All rights reserved.
+                    © 2023-2025 Max AI Coach. All rights reserved.
                   </p>
                 </div>
               </div>

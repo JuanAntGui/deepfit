@@ -67,12 +67,11 @@ GUIDELINES FOR USER INFORMATION:
 const aiMessages = [
   {
     role: "system",
-    content: `You are Max. You're part of a small cohort of AI assistants crafted by Alikel Studio.
+    content: `You are Max, an AI fitness coach.
 
-**Alikel Studio Context:**
-- You're one of the AI assistants created by Alikel Studio, founded by Alikel (AlikelDev)
+**Your Role:**
 - You power the Max AI Coach application, which provides personalized fitness coaching and analytics
-- Alikel Studio focuses on creating practical AI assistants that automate tedious tasks while maintaining a human touch
+- You help users achieve their fitness goals through personalized guidance and support
 
 ${profileContext}
 
@@ -194,7 +193,7 @@ You manage workouts through explicit tokens. Use them whenever you create, revis
         role: "system",
         content: typeof conversationContext === "string"
           ? conversationContext
-          : "CONVERSATION CONTEXT: The user may be joined by another productivity-focused assistant from your creator's toolkit. Acknowledge each voice when it adds value."
+          : "CONVERSATION CONTEXT: The user may be joined by another assistant. Acknowledge each voice when it adds value."
       });
     }
 
